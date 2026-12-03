@@ -99,6 +99,10 @@ export function createApp({
     }),
   );
 
+  app.get('/', (_req, res) => {
+    res.sendFile(path.join(publicDir, 'index.html'));
+  });
+
   app.use('/api', (_req, res) => {
     res.status(404).json({ success: false, message: 'Endpoint not found' });
   });
@@ -139,3 +143,6 @@ if (isDirectExecution) {
   process.on('SIGINT', () => shutdown('SIGINT'));
   process.on('SIGTERM', () => shutdown('SIGTERM'));
 }
+
+const vercelApp = env.isVercel ? createApp().app : null;
+export default vercelApp;

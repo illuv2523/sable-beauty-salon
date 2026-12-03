@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>SABLE — Дом эстетики и ухода в Ташкенте</title>
+  <meta name="description" content="Спокойный салон эстетики и бережного ухода в Ташкенте. Индивидуальный подбор процедуры за 1 минуту, прозрачные цены и запись к ведущим мастерам.">
+
+  <!-- Open Graph / Telegram & WhatsApp Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SABLE — Дом эстетики и ухода в Ташкенте">
+  <meta property="og:description" content="Сложные окрашивания, японский маникюр, архитектура бровей и эстетическая косметология. Подберите процедуру за 1 минуту и получите −10% на первый визит.">
+  <meta property="og:image" content="/images/og-preview.jpg">
+  <meta property="og:locale" content="ru_RU">
+  <meta name="theme-color" content="#F6F3EE">
+
+  <!-- Editorial Typography Preconnect & Preload -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Manrope:wght@400;500;600&display=swap">
+
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="/css/quiz.css">
+</head>
+<body>
+  <!-- Minimalist Sticky Header -->
+  <header id="site-header" class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand-mark" aria-label="SABLE — На главную">SABLE</a>
+
+      <nav class="header-nav" aria-label="Основная навигация">
+        <a href="#services">Услуги</a>
+        <a href="#masters">Мастера</a>
+        <a href="#portfolio">Работы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+998712004567" class="header-phone tabular">+998 71 200-45-67</a>
+        <a href="https://t.me/sable_atelier_admin" class="btn btn--secondary btn--compact" data-quiz-trigger="open" data-source="header_cta">
+          Записаться
+        </a>
+        <button id="menu-open-btn" type="button" class="menu-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M3 6.5H17M3 13.5H17" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu__top">
+      <span class="brand-mark">SABLE</span>
+      <button id="menu-close-btn" type="button" class="menu-toggle" aria-label="Закрыть меню">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+
+    <nav class="mobile-menu__links" aria-label="Мобильное меню">
+      <a href="#services">Услуги и цены</a>
+      <a href="#masters">Наши мастера</a>
+      <a href="#portfolio">Портфолио</a>
+      <a href="#faq">Частые вопросы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+
+    <div class="mobile-menu__footer">
+      <a href="tel:+998712004567" class="tabular">+998 71 200-45-67</a>
+      <span style="font-size:0.875rem;color:var(--text-secondary);">Ташкент, ул. Тараса Шевченко, 24 • 09:00–21:00</span>
+      <a href="https://t.me/sable_atelier_admin" class="btn btn--primary" data-quiz-trigger="open" data-source="mobile_menu">
+        Подобрать услугу и записаться
+      </a>
+    </div>
+  </div>
+
+  <main>
+    <!-- 1. Hero Section (Asymmetric 12-Col Split) -->
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">Ташкент • Дом эстетики и ухода</span>
+          <h1 class="heading-1">Искусство <em>бережного</em> преображения</h1>
+          <p class="hero-subtitle">
+            Пространство спокойного света, натуральной эстетики и мастеров, которые слышат ваши пожелания. Поможем выбрать оптимальную процедуру или сразу подберем удобное время.
+          </p>
+
+          <div class="hero-compliment">
+            <span class="hero-compliment__dot" aria-hidden="true"></span>
+            <span>Комплимент к первому визиту: −10% на любую услугу</span>
+          </div>
+
+          <div class="hero-actions">
+            <a href="https://t.me/sable_atelier_admin" class="btn btn--primary" data-quiz-trigger="open" data-source="hero_primary">
+              Подобрать услугу и записаться
+            </a>
+            <a href="https://t.me/sable_atelier_admin" class="btn btn--secondary" data-quiz-trigger="fast" data-source="hero_fast">
+              Быстрая запись
+            </a>
+          </div>
+
+          <div class="hero-meta tabular">
+            <span>Ежедневно 09:00–21:00</span>
+            <span>ул. Тараса Шевченко, 24</span>
+            <span>Ответ администратора до 10 мин</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <img
+              class="editorial-photo"
+              src="/images/hero-atelier.webp"
+              alt="Светлый минималистичный интерьер дома эстетики SABLE с травертином и натуральным льном"
+              width="900"
+              height="1200"
+              fetchpriority="high"
+            >
+          </div>
+          <div class="hero-caption">
+            <span>Атмосфера SABLE</span>
+            <span class="tabular">41.3016° N, 69.2797° E</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cosmetics Brands & 3-Stage Sterilization Strip -->
+    <section class="standards-strip" aria-label="Косметика и стандарты безопасности">
+      <div class="container standards-grid">
+        <div class="brands-row" aria-label="Бренды, на которых мы работаем">
+          <span class="brand-item">Davines</span>
+          <span class="brand-item">Kevin.Murphy</span>
+          <span class="brand-item">Luxio</span>
+          <span class="brand-item">Biologique Recherche</span>
+        </div>
+        <div class="sterility-note">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 3L5 6V11.5C5 16.2 8 20.1 12 21.5C16 20.1 19 16.2 19 11.5V6L12 3Z" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round"/>
+            <path d="M9 12L11 14L15.5 9.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>3-этапная медицинская стерилизация в автоклаве: крафт-пакет с индикатором вскрывается строго при вас.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Services Section (Editorial Price Menu) -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Наши направления и услуги</span>
+          <h2 class="heading-2">Меню процедур с <em>прозрачной</em> стоимостью</h2>
+          <p class="section-lead">
+            Нажмите на любую услугу, чтобы перейти к выбору мастера и свободного времени. Если сомневаетесь в технике — мы поможем подобрать её за минуту.
+          </p>
+        </div>
+
+        <div class="services-layout">
+          <div class="tabs-scroll">
+            <div id="service-tabs" class="service-tabs" role="tablist" aria-label="Категории услуг">
+              <button type="button" role="tab" class="service-tab is-active" aria-selected="true" data-category-id="hair">Волосы</button>
+              <button type="button" role="tab" class="service-tab" aria-selected="false" data-category-id="nails">Ногтевой сервис</button>
+              <button type="button" role="tab" class="service-tab" aria-selected="false" data-category-id="brows">Брови и ресницы</button>
+              <button type="button" role="tab" class="service-tab" aria-selected="false" data-category-id="skin">Косметология</button>
+            </div>
+          </div>
+
+          <div id="service-list" class="service-list" role="tabpanel">
+            <!-- Static SEO/No-JS fallback rows replaced/enhanced by main.js -->
+            <a href="https://t.me/sable_atelier_admin" class="service-row" data-quiz-trigger="service" data-category-id="hair" data-service-name="Стрижка, уход и укладка">
+              <span class="service-row__info">
+                <span class="service-row__title">Стрижка, уход и укладка</span>
+                <span class="service-row__desc">Диагностика, деликатное мытье с массажем головы, форма с учетом роста волос и укладка</span>
+              </span>
+              <span class="service-row__right">
+                <span class="service-row__meta tabular">
+                  <span class="service-row__price">от 350 000 сум</span>
+                  <span class="service-row__duration">1.5 часа</span>
+                </span>
+              </span>
+            </a>
+          </div>
+
+          <div class="services-footer-cta">
+            <p class="section-lead">Не знаете, что выбрать — тонирование, Airtouch или холодное восстановление?</p>
+            <button type="button" class="text-link" data-quiz-trigger="open" data-source="services_helper">
+              Пройти умный подбор за 1 минуту
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Masters Section -->
+    <section id="masters" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Команда SABLE</span>
+          <h2 class="heading-2">Наши <em>мастера</em></h2>
+          <p class="section-lead">
+            Специалисты с профильным образованием, живым вкусом и уважением к естественной красоте. Выбор мастера сразу подставит его имя в форму записи.
+          </p>
+        </div>
+
+        <div id="masters-grid" class="masters-grid" aria-label="Список мастеров салона">
+          <!-- Populated cleanly from data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Portfolio (Before/After) & Reviews -->
+    <section id="portfolio" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Портфолио и отзывы</span>
+          <h2 class="heading-2">Реальные работы <em>До и После</em></h2>
+          <p class="section-lead">
+            Снимки при естественном дневном свете без ретуши и фильтров. Нажмите на любую карточку, чтобы увидеть детали техники и записаться к автору работы.
+          </p>
+        </div>
+
+        <!-- Interactive Before / After Showcase -->
+        <div class="ba-showcase">
+          <div id="ba-slider" class="ba-slider">
+            <img
+              class="ba-slider__img editorial-photo"
+              src="/images/portfolio-hair-before.webp"
+              alt="Волосы до окрашивания Airtouch: отросший теплый оттенок и сухие концы"
+              width="900"
+              height="1200"
+              loading="lazy"
+            >
+            <div class="ba-slider__after-wrap">
+              <img
+                class="ba-slider__img editorial-photo"
+                src="/images/portfolio-hair-after.webp"
+                alt="Волосы после сложного окрашивания Airtouch и холодного восстановления: чистый бежевый блонд и блеск"
+                width="900"
+                height="1200"
+                loading="lazy"
+              >
+            </div>
+            <div class="ba-slider__divider" aria-hidden="true">
+              <div class="ba-slider__handle">
+                <svg width="18" height="18" viewBox="0 0 20 20" fill="none">
+                  <path d="M7 6L3 10L7 14M13 6L17 10L13 14" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+            </div>
+            <span class="ba-slider__tag ba-slider__tag--before">До</span>
+            <span class="ba-slider__tag ba-slider__tag--after">После</span>
+            <label for="ba-range" class="sr-only">Сравнить фотографию до и после процедуры</label>
+            <input id="ba-range" class="ba-slider__range" type="range" min="5" max="95" value="52" aria-label="Сравнение До и После">
+          </div>
+
+          <div class="ba-details">
+            <span class="eyebrow">Кейс колористики</span>
+            <h3 class="heading-2" style="font-size: clamp(1.75rem, 2.5vw, 2.25rem);">Airtouch и липидное восстановление</h3>
+            <p class="section-lead">
+              Убрали неравномерный теплый оттенок и пересушенность по длине, выстроили плавную растяжку в натуральном бежевом блонде с мягким отрастанием до полугода.
+            </p>
+            <div class="ba-specs tabular">
+              <div>
+                <span class="ba-spec__label">Мастер</span>
+                <span class="ba-spec__val">Елена Соколова</span>
+              </div>
+              <div>
+                <span class="ba-spec__label">Длительность</span>
+                <span class="ba-spec__val">3.5 часа</span>
+              </div>
+              <div>
+                <span class="ba-spec__label">Техника</span>
+                <span class="ba-spec__val">Airtouch + Davines</span>
+              </div>
+              <div>
+                <span class="ba-spec__label">Стоимость</span>
+                <span class="ba-spec__val">от 1 450 000 сум</span>
+              </div>
+            </div>
+            <button
+              type="button"
+              class="btn btn--primary"
+              data-quiz-trigger="service"
+              data-category-id="hair"
+              data-service-name="Сложное окрашивание Airtouch / Шатуш"
+              data-master-name="Елена Соколова"
+            >
+              Хочу так же
+            </button>
+          </div>
+        </div>
+
+        <!-- Category Filters -->
+        <div id="portfolio-filters" class="portfolio-filters" role="group" aria-label="Фильтр работ по направлениям">
+          <button type="button" class="filter-pill is-active" data-filter="all">Все работы</button>
+          <button type="button" class="filter-pill" data-filter="hair">Волосы</button>
+          <button type="button" class="filter-pill" data-filter="nails">Ногтевой сервис</button>
+          <button type="button" class="filter-pill" data-filter="brows">Брови и ресницы</button>
+          <button type="button" class="filter-pill" data-filter="skin">Косметология</button>
+        </div>
+
+        <div id="portfolio-grid" class="portfolio-grid">
+          <!-- Populated from data.js -->
+        </div>
+
+        <div class="portfolio-more-wrap">
+          <button id="portfolio-more-btn" type="button" class="btn btn--secondary" hidden>Показать еще работы</button>
+        </div>
+
+        <!-- Reviews -->
+        <div id="reviews-grid" class="reviews-grid" aria-label="Отзывы клиентов">
+          <!-- Populated from data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Interior Atmosphere Strip -->
+    <section class="section" aria-label="Интерьер и атмосфера">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Пространство</span>
+          <h2 class="heading-2">Тишина, свет и <em>внимание</em> к деталям</h2>
+          <p class="section-lead">
+            Мы спроектировали SABLE так, чтобы первый визит ощущался как спокойный перерыв в середине дня.
+          </p>
+        </div>
+
+        <div class="atmosphere-track">
+          <figure class="atmosphere-item">
+            <div class="atmosphere-item__media">
+              <img class="editorial-photo" src="/images/interior-coffee.webp" alt="Свежий эспрессо в керамической чашке на столике из травертина" width="960" height="720" loading="lazy">
+            </div>
+            <figcaption>Свежемолотый эспрессо или травяной чай к каждой процедуре</figcaption>
+          </figure>
+          <figure class="atmosphere-item">
+            <div class="atmosphere-item__media">
+              <img class="editorial-photo" src="/images/interior-shelf.webp" alt="Полки из темного дуба с ботаническими уходами в темном стекле" width="960" height="720" loading="lazy">
+            </div>
+            <figcaption>Профессиональные формулы с мягкими составами без агрессивных отдушек</figcaption>
+          </figure>
+          <figure class="atmosphere-item">
+            <div class="atmosphere-item__media">
+              <img class="editorial-photo" src="/images/interior-space.webp" alt="Кресло из букле в мягком утреннем свете у арочного зеркала" width="960" height="720" loading="lazy">
+            </div>
+            <figcaption>Просторные зоны и деликатное расстояние между креслами для вашего комфорта</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section">
+      <div class="container faq-layout">
+        <div class="faq-intro">
+          <span class="eyebrow">Частые вопросы</span>
+          <h2 class="heading-2" style="margin-top: 14px;">Важные детали перед <em>визитом</em></h2>
+          <p class="section-lead" style="margin-top: 16px;">
+            Собрали честные ответы о стерильности, парковке, оплате и переносе записи.
+          </p>
+        </div>
+
+        <div id="faq-list" class="faq-list">
+          <!-- Populated from data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Location & Contacts -->
+    <section id="contacts" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Локация и контакты</span>
+          <h2 class="heading-2">Будем рады <em>видеть</em> вас</h2>
+        </div>
+
+        <div class="contacts-grid">
+          <div class="contacts-info">
+            <div class="contact-rows">
+              <div class="contact-row">
+                <span class="contact-row__label">Адрес</span>
+                <span class="contact-row__value">Ташкент, ул. Тараса Шевченко, 24</span>
+                <span class="contact-row__hint">Вход со двора, бесплатная парковка для гостей</span>
+              </div>
+              <div class="contact-row">
+                <span class="contact-row__label">График работы</span>
+                <span class="contact-row__value tabular">Ежедневно, 09:00–21:00</span>
+              </div>
+              <div class="contact-row">
+                <span class="contact-row__label">Телефон администратора</span>
+                <a href="tel:+998712004567" class="contact-row__value tabular">+998 71 200-45-67</a>
+              </div>
+              <div class="contact-row">
+                <span class="contact-row__label">Мессенджеры и соцсети</span>
+                <div class="route-links" style="margin-top: 6px;">
+                  <a href="https://t.me/sable_atelier_admin" target="_blank" rel="noopener noreferrer" class="text-link">Telegram</a>
+                  <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="text-link">Instagram</a>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <span class="contact-row__label" style="display:block;margin-bottom:12px;">Построить маршрут</span>
+              <div class="route-links">
+                <a href="https://yandex.uz/maps/?text=Ташкент,+улица+Тараса+Шевченко,+24" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--compact">Яндекс.Карты</a>
+                <a href="https://maps.google.com/?q=Taras+Shevchenko+24+Tashkent" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--compact">Google Maps</a>
+                <a href="https://2gis.uz/tashkent/search/Тараса%20Шевченко%2024" target="_blank" rel="noopener noreferrer" class="btn btn--secondary btn--compact">2ГИС</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Styled Architectural Map in Muted Travertine & Stone Tones -->
+          <div class="map-card" aria-label="Схема расположения салона SABLE">
+            <svg class="map-svg" viewBox="0 0 720 480" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <rect width="720" height="480" fill="#EAE3D9"/>
+              <!-- City blocks -->
+              <rect x="44" y="36" width="170" height="118" fill="#F2EDE6"/>
+              <rect x="242" y="36" width="194" height="118" fill="#F2EDE6"/>
+              <rect x="468" y="36" width="210" height="118" fill="#F2EDE6"/>
+              <rect x="44" y="184" width="170" height="132" fill="#F2EDE6"/>
+              <rect x="242" y="184" width="194" height="132" fill="#E3DAD0" stroke="#DCD4C8"/>
+              <rect x="468" y="184" width="210" height="132" fill="#F2EDE6"/>
+              <rect x="44" y="346" width="170" height="106" fill="#F2EDE6"/>
+              <rect x="242" y="346" width="194" height="106" fill="#F2EDE6"/>
+              <rect x="468" y="346" width="210" height="106" fill="#F2EDE6"/>
+
+              <!-- Streets -->
+              <path d="M0 168H720M0 330H720" stroke="#FDFBF7" stroke-width="18"/>
+              <path d="M228 0V480M452 0V480" stroke="#FDFBF7" stroke-width="16"/>
+              <path d="M0 168H720M0 330H720" stroke="#DCD4C8" stroke-width="1"/>
+              <path d="M228 0V480M452 0V480" stroke="#DCD4C8" stroke-width="1"/>
+
+              <!-- Street labels -->
+              <text x="256" y="172" fill="#6B635B" font-family="Manrope, sans-serif" font-size="11" letter-spacing="1.4">УЛ. ТАРАСА ШЕВЧЕНКО</text>
+              <text x="484" y="334" fill="#6B635B" font-family="Manrope, sans-serif" font-size="11" letter-spacing="1.4">УЛ. ФИДОКОР</text>
+              <text x="234" y="100" fill="#6B635B" font-family="Manrope, sans-serif" font-size="10" letter-spacing="1.2" transform="rotate(90 234 100)">ПЕРЕУЛОК МИРАБАД</text>
+
+              <!-- Minimalist SABLE Pin -->
+              <circle cx="340" cy="242" r="34" fill="#8C4A3E" fill-opacity="0.12"/>
+              <circle cx="340" cy="242" r="14" fill="#1E1B18"/>
+              <circle cx="340" cy="242" r="4" fill="#F6F3EE"/>
+              <text x="364" y="246" fill="#1E1B18" font-family="Cormorant Garamond, serif" font-size="22" letter-spacing="2">SABLE</text>
+            </svg>
+
+            <div class="map-overlay-card">
+              <p class="map-overlay-card__title">SABLE Beauty House</p>
+              <p class="map-overlay-card__text">ул. Тараса Шевченко, 24 • Ориентир: тихий внутренний двор, 5 минут пешком от метро «Минг Урик».</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Concise Editorial Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <p class="footer-col-title">Адрес</p>
+          <div class="footer-links">
+            <span>Ташкент, ул. Тараса Шевченко, 24</span>
+            <span style="color:var(--text-secondary);">Вход со двора, бесплатная парковка</span>
+          </div>
+        </div>
+        <div>
+          <p class="footer-col-title">Часы работы</p>
+          <div class="footer-links tabular">
+            <span>Понедельник — Воскресенье</span>
+            <span style="color:var(--text-secondary);">09:00 — 21:00</span>
+          </div>
+        </div>
+        <div>
+          <p class="footer-col-title">Связь</p>
+          <div class="footer-links">
+            <a href="tel:+998712004567" class="tabular">+998 71 200-45-67</a>
+            <a href="https://t.me/sable_atelier_admin" target="_blank" rel="noopener noreferrer">Telegram</a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+          </div>
+        </div>
+        <div>
+          <p class="footer-col-title">Информация</p>
+          <div class="footer-links">
+            <button type="button" style="text-align:left;" data-quiz-trigger="open" data-source="footer">Подобрать услугу</button>
+            <button type="button" style="text-align:left;" data-open-privacy>Политика конфиденциальности</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-wordmark" aria-hidden="true">SABLE</div>
+
+      <div class="footer-bottom">
+        <span>© 2026 SABLE Beauty House. Все права защищены.</span>
+        <span>Заявки обрабатываются бережно и без рассылок.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Understated Floating Pill (Desktop, shown after dismissing quiz) -->
+  <button id="floating-quiz-pill" type="button" class="floating-quiz-pill" aria-label="Открыть подбор услуги">
+    <span class="floating-quiz-pill__dot" aria-hidden="true"></span>
+    <span>Подобрать услугу</span>
+  </button>
+
+  <!-- Thumb-Zone Sticky Bar (Mobile, shown below Hero) -->
+  <div id="mobile-sticky-bar" class="mobile-sticky-bar">
+    <button type="button" class="btn btn--primary" data-quiz-trigger="open" data-source="mobile_sticky">
+      Подобрать услугу и записаться
+    </button>
+  </div>
+
+  <!-- Entry Quiz Drawer (Desktop) / Bottom Sheet (Mobile) -->
+  <div id="quiz-backdrop" class="quiz-backdrop" aria-hidden="true">
+    <div
+      id="quiz-panel"
+      class="quiz-panel"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Подбор услуги и запись в салон SABLE"
+    >
+      <div id="quiz-sheet-handle" class="quiz-sheet-handle" aria-hidden="true"></div>
+      <div class="quiz-progress-track" aria-hidden="true">
+        <div id="quiz-progress-fill" class="quiz-progress-fill"></div>
+      </div>
+
+      <div class="quiz-header">
+        <button id="quiz-back-btn" type="button" class="quiz-back-btn is-hidden">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M13 8H3M3 8L7 4M3 8L7 12" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>Назад</span>
+        </button>
+
+        <span id="quiz-step-counter" class="quiz-step-counter tabular">СТАРТ</span>
+
+        <button id="quiz-close-btn" type="button" class="quiz-close-btn" aria-label="Закрыть подбор">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M4.5 4.5L13.5 13.5M13.5 4.5L4.5 13.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <div id="quiz-context-banner" class="quiz-context-banner" hidden>
+        <span id="quiz-context-text"></span>
+        <button id="quiz-context-clear" type="button" class="quiz-context-banner__clear">Сбросить</button>
+      </div>
+
+      <div id="quiz-body" class="quiz-body"></div>
+    </div>
+  </div>
+
+  <!-- Portfolio Lightbox Modal -->
+  <div id="portfolio-lightbox" class="modal-backdrop" aria-hidden="true">
+    <div class="lightbox-card" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+      <div class="lightbox-card__media">
+        <img id="lightbox-img" class="editorial-photo" src="" alt="">
+      </div>
+      <div class="lightbox-card__body">
+        <button id="lightbox-close" type="button" class="lightbox-close" aria-label="Закрыть просмотр">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M4.5 4.5L13.5 13.5M13.5 4.5L4.5 13.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <div>
+          <span id="lightbox-category" class="eyebrow"></span>
+          <h3 id="lightbox-title" class="quiz-title" style="margin-top: 8px;"></h3>
+          <p id="lightbox-meta" class="tabular" style="font-size:0.875rem;color:var(--text-secondary);margin:0 0 14px;"></p>
+          <p id="lightbox-desc" style="font-size:0.9375rem;color:var(--text-secondary);margin:0;"></p>
+        </div>
+        <button id="lightbox-cta" type="button" class="btn btn--primary">Хочу так же</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Privacy Policy Modal -->
+  <div id="privacy-modal" class="modal-backdrop" aria-hidden="true">
+    <div class="privacy-card" role="dialog" aria-modal="true" aria-labelledby="privacy-title">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;">
+        <h3 id="privacy-title" class="quiz-title" style="margin:0;">Политика конфиденциальности</h3>
+        <button id="privacy-close" type="button" class="lightbox-close" aria-label="Закрыть">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M4.5 4.5L13.5 13.5M13.5 4.5L4.5 13.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+      <p style="font-size:0.9375rem;color:var(--text-secondary);">
+        Дом эстетики SABLE использует ваши контактные данные (имя, номер телефона, ник в Telegram и комментарии к записи) исключительно для согласования времени визита, подбора мастера и закрепления скидки на первый визит.
+      </p>
+      <p style="font-size:0.9375rem;color:var(--text-secondary);">
+        Мы не передаем данные третьим лицам и не отправляем рекламные рассылки. Вы можете в любой момент запросить удаление своих данных, написав администратору в Telegram.
+      </p>
+    </div>
+  </div>
+
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>
